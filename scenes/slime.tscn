@@ -57,3 +57,11 @@ position = Vector2(0, -12)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1319459319]
 position = Vector2(0, 5.5)
 shape = SubResource("RectangleShape2D_0l8pv")
+
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=2028262743]
+position = Vector2(0, -6)
+target_position = Vector2(7, 0)
+
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=2064141196]
+position = Vector2(0, -6)
+target_position = Vector2(-6, 0)
