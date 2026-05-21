@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cf02agjrlvj11"]
 
 [ext_resource type="Script" uid="uid://coqcaaoebjo7m" path="res://scripts/slime.gd" id="1_n6pvg"]
-[ext_resource type="Texture2D" uid="uid://cai20c1v0t3ub" path="res://assets/sprites/slime_green.png" id="1_p2gj0"]
+[ext_resource type="Texture2D" uid="uid://dwwx1wm7q715o" path="res://assets/sprites/slime_green.png" id="1_p2gj0"]
 [ext_resource type="PackedScene" uid="uid://bylcqjvu02why" path="res://scenes/killzone.tscn" id="2_n6pvg"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pjw23"]
